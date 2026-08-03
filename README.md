@@ -42,37 +42,37 @@ The application is built using **PHP, MySQL, HTML, CSS and JavaScript** with a m
 
 ## 🔐 Login Page
 
-![Login](images/Login%20Page%20.png)
+![Login Page](images/login-page.png)
 
 ---
 
 ## 📊 Dashboard
 
-![Dashboard](images/Dashboard(1).png)
+![Dashboard](images/dashboard.png)
 
 ---
 
 ## 🐶 Animals Module
 
-![Animals](images/Animals.png)
+![Animals](images/animals.png)
 
 ---
 
 ## 🐦 Birds Module
 
-![Birds](images/Birds.png)
+![Birds](images/birds.png)
 
 ---
 
 ## 🛍️ Products Module
 
-![Products](images/Pet%20Products.png)
+![Pet Products](images/pet-products.png)
 
 ---
 
 ## 📑 Reports Module
 
-![Reports](images/Reports.png)
+![Reports](images/reports.png)
 
 ---
 
